@@ -236,7 +236,7 @@ params:
           turbulent one, the flux reaching the disk is largely set by the balance between wind advection and
           turbulent diffusion. In all cases, the wind depletes lower-energy CRs the most.
         outputs:
-          - "Paper: **Dai, Z.**, & Bai, X.-N., *Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework*, ApJ, in prep."
+          - "Paper: **Dai, Z.**, & Bai, X.-N., *Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework*, submitted to ApJ (Nov 2026)."
           - "Contributed talk at The Lin-Bridge Exoplanet Symposium (Jingzhou, Oct 2026), which received the Lin-Bridge Scholarship (First Prize)"
 
       - title: "Long-term evolution of transient super-Eddington disks (e.g., micro-TDEs) and their wind emission"
@@ -269,7 +269,7 @@ params:
       items:
         - authors: "**Dai, Z.**, & Bai, X.-N."
           title: "Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework"
-          venue: "ApJ, in prep."
+          venue: "submitted to ApJ (Nov 2026)."
           # Once posted, set url to the arXiv abstract page; the title becomes a link.
           url: ""
     talks:
