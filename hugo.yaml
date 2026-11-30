@@ -203,7 +203,7 @@ params:
         GPA: "**GPA: 4.0 / 4.0** | **Rank: 1 / 18**"
         content: |-
           - Tsinghua Xuetang Talents Program in Physics (Chi-Sun Yeh Class)
-          - Perfect grades (4.00/4.00) across all 26 major courses (including 8 A+, 14 A)
+          - 4.00/4.00 across all physics, astronomy, and mathematics coursework, including 6 A+ grades
 
       - title: "Exchange Student in Astrophysics"
         school:
@@ -220,7 +220,7 @@ params:
     navTitle: "Research"
     items:
       - title: "Cosmic-ray transport in protoplanetary disk winds"
-        institution: "Institute for Advanced Study, Tsinghua University"
+        institution: "Chen-Ning Yang Institute for Advanced Study, Tsinghua University"
         institutionUrl: "https://www.ias.tsinghua.edu.cn/en"
         role: "Research Assistant"
         advisor: "Prof. Xue-Ning Bai"
@@ -228,18 +228,22 @@ params:
         date: "Mar 2025 – Present"
         location: "Beijing, China"
         content: |-
-          Cosmic rays (CRs) are a key ionization source in protoplanetary disks (PPDs), but it is unclear how
-          much of the interstellar flux survives the trip through a disk's magnetized wind. I wrote a Python
-          particle-transport code from scratch that follows CR protons along a field line of a magneto-thermal
-          wind model under the guiding-center approximation, with pitch-angle scattering and cross-field
-          diffusion standing in for turbulence. In a laminar wind, CRs lose energy to the outflow. In a
-          turbulent one, the flux reaching the disk is largely set by the balance between wind advection and
-          turbulent diffusion. In all cases, the wind depletes lower-energy CRs the most.
+          Cosmic rays help ionize protoplanetary disks. How much of the interstellar proton flux reaches
+          a disk through its magnetized wind? To answer this, I wrote a GPU code that follows proton
+          guiding centers through the wind and includes pitch-angle scattering and cross-field diffusion.
+          For a laminar wind, I derived an analytic estimate of the flux that agrees with the simulations.
+          Energy losses in the wind can prevent protons injected near the light cylinder from reaching the disk.
+
+          For turbulent winds, I defined a radial modulation depth, <math><msub><mi>ℳ</mi><mi>R</mi></msub></math>,
+          to quantify the competition between outward wind advection and diffusion. The proton flux begins
+          to fall when advection overtakes diffusion, at <math><msub><mi>ℳ</mi><mi>R</mi></msub><mo>∼</mo><mn>1</mn></math>.
+          In a tightly wound magnetic field, even weak fluctuations can suppress the flux of GeV protons.
+          The attenuation is stronger at lower energies.
         outputs:
-          - "Paper: **Dai, Z.**, & Bai, X.-N., *Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework*, submitted to ApJ (Nov 2026)."
+          - "Preprint with Xue-Ning Bai · [arXiv:2611.35734](https://arxiv.org/abs/2611.35734) (submitted to ApJ)."
           - "Contributed talk at The Lin-Bridge Exoplanet Symposium (Jingzhou, Oct 2026), which received the Lin-Bridge Scholarship (First Prize)"
 
-      - title: "Long-term evolution of transient super-Eddington disks (e.g., micro-TDEs) and their wind emission"
+      - title: "Long-term evolution and wind emission of transient super-Eddington disks"
         institution: "Department of Astronomy, UC Berkeley"
         institutionUrl: "https://astro.berkeley.edu/"
         role: "Research Assistant"
@@ -248,16 +252,17 @@ params:
         date: "May 2026 – Present"
         location: "Berkeley, CA, USA"
         content: |-
-          A micro-tidal disruption event (micro-TDE) occurs when a star is torn apart by a stellar-mass
-          black hole. The resulting disk accretes at highly super-Eddington rates, so photons are trapped in
-          the gas and the disk evolves almost adiabatically. I study such transient disks with long-duration
-          2D viscous hydrodynamic simulations in Athena++, for which I implemented an anisotropic shear
-          viscosity. Starting from a Stone et al. (1999) torus with a radiation-dominated equation of state
-          (γ = 4/3), the runs follow viscous spreading, angular momentum transport, and mass outflow over
-          many viscous times, and preliminary results show the disk converging toward self-similar
-          evolution in radius and time. I then post-process the simulated outflow to compute light curves
-          of the disk-wind emission; the resulting disk histories will also inform models of long-lived
-          transients such as the late UV plateau of AT2018cow.
+          When a stellar-mass black hole tidally disrupts a star, the debris can form a disk that
+          accretes far above the Eddington rate. I use long-duration, two-dimensional hydrodynamic
+          simulations in Athena++ to study how such disks evolve and what light curves their winds
+          could produce.
+
+          I implemented azimuthal shear viscosity in Athena++ and measured how the inflow rate varies
+          with radius. In the inner disk, the inflow rate scales approximately as
+          <math><msub><mi>Ṁ</mi><mi mathvariant="normal">in</mi></msub><mo>∝</mo><msup><mi>r</mi><mn>0.6</mn></msup></math>.
+          Circulation accounts for most of the decrease in inflow toward the black hole. Farther out
+          in the disk, a variable outflow persists. Preliminary results from these simulations were
+          included in Prof. Wenbin Lu’s NSF proposal.
 
   # Publications & Talks (layouts/partials/sections/publications.html)
   publications:
@@ -265,13 +270,13 @@ params:
     title: "Publications & Talks"
     navTitle: "Publications"
     papers:
-      title: "Publications & Manuscripts"
+      title: "Publications"
       items:
         - authors: "**Dai, Z.**, & Bai, X.-N."
+          year: 2026
           title: "Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework"
-          venue: "submitted to ApJ (Nov 2026)."
-          # Once posted, set url to the arXiv abstract page; the title becomes a link.
-          url: ""
+          venue: "arXiv:2611.35734 (submitted to ApJ)."
+          url: "https://arxiv.org/abs/2611.35734"
     talks:
       title: "Talks"
       items:
@@ -293,7 +298,7 @@ params:
         detail: "Ministry of Education of China, highest honor for undergraduates"
         date: "2024, 2025, 2026"
       - name: "Lin-Bridge Scholarship, First Prize"
-        detail: "Nanjing University, for contributed talk"
+        detail: "Nanjing University, one of two first prizes for contributed talks"
         date: "2026"
       - name: "Chi-Sun Yeh Scholarship"
         detail: "Tsinghua Xuetang Talents Program in Physics"
@@ -316,9 +321,10 @@ params:
     items:
       - title: "Rosseland Mean Opacity of Pure Hydrogen Gas"
         date: "Apr 2026"
-        content: "Developed a Python framework to compute the Rosseland mean opacity of pure hydrogen gas in LTE,
-          and benchmarked it against the Los Alamos TOPS opacity tables. Located the regimes where the two
-          disagree most and analyzed the physical channels missing from the calculation that cause the discrepancy."
+        content: >-
+          Built a Python model to calculate the Rosseland mean opacity of pure hydrogen in local thermodynamic
+          equilibrium. Using only continuum opacity sources, the model agreed with the Los Alamos TOPS tables
+          to within 10% at 238 of 276 grid points.
         image: "/images/projects/benchmark_kR_vs_T_slide.png"
         featured:
           name: "Read Report"
@@ -330,11 +336,13 @@ params:
           - icon: "fab fa-github"
             url: "https://github.com/Zireael-Rhena/Rosseland-Mean-Opacity"
 
-      - title: "Lyman-Break Galaxy (LBG) Selection from Photometric Data"
+      - title: "Lyman-Break Galaxy Selection from the CLAUDS Photometric Catalog"
         date: "Jan 2026"
-        content: "Developed a LightGBM classifier to identify Lyman-break galaxies at redshift 2–3 from CLAUDS photometry.
-          After correcting for selection bias with TSR/SSR metrics, the model reached 0.995 AUC and 92.0% purity,
-          outperforming the traditional u-dropout method with a 3.3× larger sample."
+        content: >-
+          Trained a LightGBM classifier to select Lyman-break galaxy candidates from CLAUDS photometry.
+          It selected 3.3 times as many candidates as the traditional u-dropout color cuts. Among the
+          LightGBM candidates, 92% had photometric redshifts above 2, compared with 79% of the
+          color-selected candidates.
         image: "/images/projects/lbg_selection.png"
         featured:
           name: "Read Report"
@@ -349,9 +357,10 @@ params:
 
       - title: "Jiangmen Underground Neutrino Observatory (JUNO) Simulation"
         date: "Aug 2025"
-        content: "Built a Python Monte Carlo framework to simulate photon transport, including Fresnel reflection, across 17,612 PMTs.
-          Trained a LightGBM model with multi-center Gaussian attention to reconstruct the spatial-temporal probe functions,
-          reducing the integral error to ~3%."
+        content: >-
+          Wrote a Monte Carlo code to simulate photon transport to JUNO’s 17,612 photomultiplier tubes,
+          including Fresnel reflection. For event reconstruction, trained a LightGBM model to fit the
+          detector’s spatiotemporal probe functions, with an integral error of about 3%.
         image: "/images/projects/juno.png"
         featured:
           name: "View Source"
@@ -366,9 +375,9 @@ params:
 
       - title: "Spectrum and Light Curve Analysis of Supernovae"
         date: "Jun 2025"
-        content: "Analyzed multi-band photometric and spectroscopic data to classify SN 2025kid as a Type Ia supernova.
-          Extracted key parameters (peak magnitude, decline rate Δm15) of SN 2025fvw by light-curve fitting,
-          using the Phillips relation for standardization."
+        content: >-
+          Used a spectrum from the Xinglong 2.16 m telescope to classify SN 2025kid as a Type Ia supernova
+          and measure redshifts from individual spectral lines.
         image: "/images/projects/sn_lightcurve.png"
         featured:
           name: "Read Report"

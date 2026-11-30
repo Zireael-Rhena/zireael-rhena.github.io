@@ -13,8 +13,8 @@
                         <ol class="pub-list">
                             {{ range .items }}
                             <li>
-                                {{ .authors | markdownify }},
-                                <em>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</em>,
+                                {{ .authors | markdownify }}{{ with .year }} ({{ . }}).{{ else }},{{ end }}
+                                <em>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</em>.
                                 {{ .venue }}
                             </li>
                             {{ end }}
